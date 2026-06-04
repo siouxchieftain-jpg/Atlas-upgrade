@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ATLAS — Formativ evalueringsprototype</title>
+  <link rel="stylesheet" href="css/style.css">
+<link id="gfont-Playfair-Display" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@300;400;500;600;700&amp;display=swap">
+<link id="gfont-Libre-Baskerville" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@300;400;500;600;700&amp;display=swap">
+</head>
+<body>
+  <!-- Component: Welcome page | Role selection | Source: atlas-build-governance, atlas-mockup-specification Implementation Notes -->
+
+  <div class="welcome-panel">
+    <svg class="welcome-waves" viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g fill="none" stroke="currentColor" stroke-width="0.5" opacity="0.8">
+        <path d="M-20 80 Q 150 60 320 90 T 620 70"></path>
+        <path d="M-20 130 Q 180 110 340 140 T 620 120"></path>
+        <path d="M-20 200 Q 200 175 360 205 T 620 190"></path>
+        <path d="M-20 270 Q 220 250 380 280 T 620 265"></path>
+        <path d="M-20 340 Q 180 320 360 350 T 620 330"></path>
+        <path d="M-20 50 Q 220 30 400 55 T 620 35" opacity="0.5"></path>
+        <path d="M-20 230 Q 180 215 380 240 T 620 220" opacity="0.5"></path>
+      </g>
+    </svg>
+    <header class="welcome-panel__top">
+      <div class="welcome-wordmark" style="font-family: &quot;Source Serif 4&quot;">ATLAS<span class="sig" aria-hidden="true"></span></div>
+      <div class="lang-toggle"><button data-lang="no" class="active" style="width: 55px; font-size: 18px; height: 33px">NO</button><button data-lang="en" style="width: 55px; height: 33px; font-size: 18px">EN</button></div>
+    </header>
+
+    <div class="welcome-hero">
+      <div class="welcome-hero-text">
+        <h1 class="welcome-display" data-en="Welcome.">Velkommen.</h1>
+        <p class="welcome-subtitle" data-en="Bilateral referral support between GP and DPS. Select your role to view the relevant interface.">
+          Tosidig henvisningsstøtte mellom fastlege og DPS.
+          Velg din rolle for å se det relevante grensesnittet.
+        </p>
+        <div class="welcome-framing" data-en="This is a concept prototype with fictional data. Imagine it built into DIPS. Judge the idea, not the look. Choose your role to begin." style="font-size: 14px">Dette er en konseptprototype med fiktive data. Forestill deg at den er bygget inn i DIPS. Vurder ideen, ikke utseendet. Velg rollen din for å begynne.</div>
+      </div>
+
+      <div class="role-cards">
+        <a href="gp/cases.html" class="role-card" data-atlas-role="gp" style="height: 600px">
+          <span class="welcome-role-badge" aria-hidden="true">1</span>
+          <div class="welcome-role-body">
+            <h2 data-en="I am a GP" style="font-size: 45px">Jeg er fastlege</h2>
+            <p data-en="View ATLAS from the GP perspective: patient assessment, referral composition, feedback and calibration." style="font-size: 16px">Se ATLAS fra fastlegens perspektiv: pasientvurdering, utforming av henvisning, tilbakemelding og kalibrering.</p>
+          </div>
+          <span class="welcome-role-foot">
+            <span class="welcome-role-screens" data-en="Screens 1A, 1B, 1C + shared screens">Skjerm 1A, 1B, 1C + delte skjermer</span>
+            <span class="welcome-role-go" aria-hidden="true">→</span>
+          </span>
+        </a>
+
+        <a href="specialist/cases.html" class="role-card" data-atlas-role="specialist">
+          <span class="welcome-role-badge" aria-hidden="true">2</span>
+          <div class="welcome-role-body">
+            <h2 data-en="I am a DPS specialist" style="font-size: 45px">Jeg er DPS-spesialist</h2>
+            <p data-en="View ATLAS from the specialist perspective: intake assessment, feedback composition and bilateral communication." style="font-size: 16px">Se ATLAS fra spesialistens perspektiv: inntaksvurdering, tilbakemeldingskomposisjon og bilateral kommunikasjon.</p>
+          </div>
+          <span class="welcome-role-foot">
+            <span class="welcome-role-screens" data-en="Screens 2A, 2B + shared screens">Skjerm 2A, 2B + delte skjermer</span>
+            <span class="welcome-role-go" aria-hidden="true">→</span>
+          </span>
+        </a>
+      </div>
+    </div>
+
+    <footer class="prototype-disclaimer">
+      ATLAS er en formativ evalueringsprototype og skal ikke brukes til kliniske beslutninger.<br>
+      Ingen reelle pasientopplysninger eller opplysninger om helsepersonell inngår.<br>
+      <span style="font-size: 0.7rem;">ATLAS is a formative evaluation prototype and must not be used for clinical decision-making. No real patient or clinician data is included.</span>
+    </footer>
+  </div>
+
+  <script src="js/nav.js"></script>
+</body>
+</html>

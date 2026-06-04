@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ATLAS — Tilbakemeldingskomposisjon (Spesialist)</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- Screen 2B: Specialist Feedback Composition | Decision Point 5 -->
+  <nav class="nav-bar">
+    <span class="nav-title">ATLAS</span>
+    <ul class="nav-links">
+      <li><a href="2a.html" data-en="Intake assessment">Inntaksvurdering</a></li>
+      <li><a href="2b.html" class="active" data-en="Feedback">Tilbakemelding</a></li>
+      <li><a href="../shared/3a.html" data-en="Calibration">Kalibrering</a></li>
+      <li><a href="../shared/3b.html" data-en="Dialogue">Dialog</a></li>
+    </ul>
+    <span class="nav-role" data-en="DPS Specialist">DPS Spesialist</span><div class="lang-toggle"><button data-lang="no" class="active">NO</button><button data-lang="en">EN</button></div>
+  </nav>
+
+  <div class="page-container">
+
+    <div class="screen-header">
+      <h1 data-en="Feedback composition">Tilbakemeldingskomposisjon</h1>
+      <p class="screen-context" data-en="Patient: Astrid Holm, 28 years — Referral assessed by the intake team">Pasient: Astrid Holm, 28 år — Henvisning vurdert av inntaksteamet</p>
+    </div>
+
+    <!-- Component 19: Structured feedback template | DP5, DP4 | CUCF D2 | Source: atlas-mockup-specification Screen 2B Row 1 -->
+    <div class="card">
+      <div class="card-header">
+        <span class="card-title" data-en="Structured feedback">Strukturert tilbakemelding</span>
+        <span class="card-label" data-en="Categorised outcome + explanation">Kategorisert utfall + forklaring</span>
+      </div>
+      <p style="font-size: var(--text-sm); color: var(--color-text-secondary); margin-bottom: var(--space-md);" data-en="Select outcome category and provide a structured justification. Predefined reason categories reduce time spent without losing explanatory power.">
+        Velg utfallskategori og gi en strukturert begrunnelse. Forhåndsdefinerte årsakskategorier reduserer tidsbruk uten å miste forklaringskraft.
+      </p>
+
+      <div class="form-field">
+        <label class="form-label" data-en="Outcome">Utfall</label>
+        <div class="choice-group">
+          <button type="button" class="choice" aria-pressed="false"><span class="lbl" data-en="Accepted">Akseptert</span><span class="sub" data-en="Right to specialist care">Rett til helsehjelp</span></button>
+          <button type="button" class="choice" aria-pressed="true"><span class="lbl" data-en="Rejected">Avslått</span><span class="sub" data-en="No right at this time">Ingen rett nå</span></button>
+          <button type="button" class="choice" aria-pressed="false"><span class="lbl" data-en="Needs more information">Trenger mer informasjon</span><span class="sub" data-en="Returned with questions">Returnert med spørsmål</span></button>
+        </div>
+      </div>
+
+      <div class="form-field">
+        <label class="form-label" data-en="Reason category">Årsakskategori</label>
+        <div class="utype-tags" style="margin-bottom: var(--space-sm);">
+          <span class="tag tag-threshold is-selected" data-en="Situational crisis">Situasjonell krise</span>
+          <span class="tag tag-diagnostic is-selected" data-en="Functional decline of short duration">Funksjonsnedgang for kort varighet</span>
+          <span class="tag tag-epistemological" data-en="Municipal services not tried">Kommunalt tilbud ikke utprøvd</span>
+          <span class="tag" data-en="Insufficient information">Utilstrekkelig informasjon</span>
+          <span class="tag" data-en="Other reason">Annen årsak</span>
+        </div>
+        <p style="font-size: 0.75rem; color: var(--color-text-muted);" data-en="Selected categories are highlighted. Multiple categories can be selected.">Valgte kategorier er uthevet. Flere kategorier kan velges.</p>
+      </div>
+
+      <div class="form-field">
+        <label class="form-label" data-en="Explanation to the GP">Forklaring til fastlegen</label>
+        <textarea class="form-textarea" rows="4" data-en-value="The presentation is compatible with emotionally unstable personality traits, but the current crisis is primarily situational (relationship breakup). The functional decline is recent (three weeks) and does not meet the duration criterion for specialist treatment for this type of presentation. Municipal psychology service with structured crisis follow-up is considered more appropriate at the current time.">Presentasjonen er forenlig med emosjonelt ustabile personlighetstrekk, men den nåværende krisen er primært situasjonell (samlivsbrudd). Funksjonsnedgangen er av nylig dato (tre uker) og møter ikke varighetskriteriet for spesialistbehandling ved denne presentasjonstypen. Kommunal psykologtjeneste med strukturert kriseoppfølging vurderes som mer hensiktsmessig på nåværende tidspunkt.</textarea>
+      </div>
+    </div>
+
+    <!-- Component 20: Alternative pathway suggestion | DP5 | CUCF D2 | Source: atlas-mockup-specification Screen 2B Row 2 -->
+    <div class="card">
+      <div class="card-header">
+        <span class="card-title" data-en="Alternative pathway suggestion">Alternativt behandlingsforslag</span>
+        <span class="card-label" data-en="Where the patient can get help">Hvor pasienten kan få hjelp</span>
+      </div>
+      <div class="atlas-note" data-en="On rejection: suggest where the patient should be followed up instead. Reduces the moral burden of rejection and gives the GP a concrete basis for action.">
+        Ved avslag: foreslå hvor pasienten bør følges opp i stedet. Reduserer den moralske byrden ved avslag og gir fastlegen konkret handlingsgrunnlag.
+      </div>
+
+      <div class="form-field">
+        <label class="form-label" data-en="Recommended follow-up">Anbefalt oppfølging</label>
+        <textarea class="form-textarea" rows="3" data-en-value="Municipal psychologist with structured crisis follow-up. Re-refer if function does not improve within three months, or immediate re-referral if risk factors escalate.">Kommune-psykolog med strukturert kriseoppfølging. Re-henvis dersom funksjonen ikke bedres innen tre måneder, eller umiddelbar re-henvisning hvis risikofaktorer eskalerer.</textarea>
+      </div>
+
+      <div style="margin-top: var(--space-sm); font-size: var(--text-sm); color: var(--color-text-muted);">
+        <p data-en="Predefined alternatives:">Forhåndsdefinerte alternativer:</p>
+        <div style="margin-top: var(--space-xs); display: flex; gap: var(--space-xs); flex-wrap: wrap;">
+          <span class="tag" style="background: var(--color-surface-alt);" data-en="Municipal psychologist">Kommunal psykolog</span>
+          <span class="tag" style="background: var(--color-surface-alt);" data-en="Rapid mental health assistance">Rask psykisk helsehjelp</span>
+          <span class="tag" style="background: var(--color-surface-alt);" data-en="GP with pharmacological follow-up">Fastlege med medikamentell oppfølging</span>
+          <span class="tag" style="background: var(--color-surface-alt);" data-en="Private practising psychologist">Privatpraktiserende psykolog</span>
+          <span class="tag" style="background: var(--color-surface-alt);" data-en="Re-referral after observation period">Re-henvisning etter observasjonsperiode</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Component 21: Criteria explanation for GP | DP2, DP9 | CUCF D1 | Source: atlas-mockup-specification Screen 2B Row 3 -->
+    <div class="card">
+      <div class="card-header">
+        <span class="card-title" data-en="Criteria explanation for the GP">Kriterieforklaring for fastlegen</span>
+        <span class="card-label" data-en="Closes the opacity loop">Lukker opasitetsløkken</span>
+      </div>
+      <p style="font-size: var(--text-sm); color: var(--color-text-secondary); margin-bottom: var(--space-sm);" data-en="Select which criteria were not met and explain why. The explanation is displayed on the GP's feedback screen in accessible language.">
+        Velg hvilke kriterier som ikke var oppfylt og forklar hvorfor. Forklaringen gjengis på fastlegens tilbakemeldingsskjerm i et tilgjengelig språk.
+      </p>
+
+      <div class="crit-rows">
+        <div class="crit-row">
+          <span class="crit-row__name"><input type="checkbox" checked disabled> <span data-en="Functional level">Funksjonsnivå</span></span>
+          <textarea class="form-textarea" rows="1" style="min-height: auto;" data-en-value="Functional decline present, but of short duration (3 weeks). Requires longer observation period.">Funksjonsfall til stede, men av kort varighet (3 uker). Krever lengre observasjonsperiode.</textarea>
+        </div>
+        <div class="crit-row">
+          <span class="crit-row__name"><input type="checkbox" checked disabled> <span data-en="Duration">Varighet</span></span>
+          <textarea class="form-textarea" rows="1" style="min-height: auto;" data-en-value="Too short duration to differentiate between adjustment reaction and persistent disorder.">For kort varighet til å differensiere mellom tilpasningsreaksjon og vedvarende lidelse.</textarea>
+        </div>
+        <div class="crit-row">
+          <span class="crit-row__name"><input type="checkbox" checked disabled> <span data-en="Treatment benefit">Behandlingsnytte</span></span>
+          <textarea class="form-textarea" rows="1" style="min-height: auto;" data-en-value="Municipal crisis follow-up services not attempted. Specialist treatment is considered premature.">Kommunalt krise oppfølgingstilbud ikke forsøkt. Spesialistbehandling vurderes som prematur.</textarea>
+        </div>
+      </div>
+    </div>
+
+    <!-- Component 22: Patient trajectory input | DP5, DP1 | CUCF D2 | Source: atlas-mockup-specification Screen 2B Row 4 -->
+    <div class="card">
+      <div class="card-header">
+        <span class="card-title" data-en="Patient trajectory tracking">Pasientforløpsregistrering</span>
+        <span class="card-label" data-en="For accepted patients">For aksepterte pasienter</span>
+      </div>
+      <p style="font-size: var(--text-sm); color: var(--color-text-secondary); margin-bottom: var(--space-sm);" data-en="For accepted referrals: register treatment trajectory at checkpoints (3, 6, 12 months). Low friction — checkbox and short note. Results contribute to the calibration system.">
+        For aksepterte henvisninger: registrer behandlingsforløp ved kontrollpunkter (3, 6, 12 måneder). Lav friksjon — avkrysning og kort notat. Resultater bidrar til kalibreringssystemet.
+      </p>
+
+      <!-- This is a rejection case (V4), so show an example of what accepted looks like -->
+      <div style="padding: var(--space-md); background: var(--color-surface-alt); border-radius: var(--border-radius); font-size: var(--text-sm);">
+        <p style="font-weight: 500; margin-bottom: var(--space-sm);" data-en="Example — accepted patient, 3-month checkpoint:">Eksempel — akseptert pasient, 3-måneders kontrollpunkt:</p>
+        <div style="margin-bottom: var(--space-sm);">
+          <label style="display: flex; align-items: center; gap: var(--space-xs);">
+            <input type="checkbox" checked disabled> <span data-en="Treatment started">Behandling påbegynt</span>
+          </label>
+          <label style="display: flex; align-items: center; gap: var(--space-xs);">
+            <input type="checkbox" checked disabled> <span data-en="Improvement observed">Bedring observert</span>
+          </label>
+          <label style="display: flex; align-items: center; gap: var(--space-xs);">
+            <input type="checkbox" disabled> <span data-en="Unchanged">Uendret</span>
+          </label>
+          <label style="display: flex; align-items: center; gap: var(--space-xs);">
+            <input type="checkbox" disabled> <span data-en="Deterioration">Forverring</span>
+          </label>
+        </div>
+        <div class="form-field">
+          <label class="form-label" data-en="Short note">Kort notat</label>
+          <textarea class="form-textarea" rows="1" readonly style="min-height: auto;" data-en-value="Good response to cognitive therapy. Function has improved. Planning termination after an additional 3 months.">God respons på kognitiv terapi. Funksjonen er bedret. Planlegger avslutning etter ytterligere 3 måneder.</textarea>
+        </div>
+      </div>
+
+      <p style="font-size: var(--text-sm); color: var(--color-text-muted); margin-top: var(--space-sm);" data-en="This patient (Astrid Holm) was rejected. Trajectory tracking applies only to accepted patients.">
+        Denne pasienten (Astrid Holm) ble avslått. Forløpsregistrering gjelder kun aksepterte pasienter.
+      </p>
+    </div>
+
+    <div style="margin-top: var(--space-lg); display: flex; justify-content: space-between;">
+      <a href="2a.html" class="btn" data-en="&larr; Back to assessment">&larr; Tilbake til vurdering</a>
+      <a href="../shared/3a.html" class="btn btn-primary" data-en="See calibration overview &rarr;">Se kalibreringsoversikt &rarr;</a>
+    </div>
+
+  </div>
+
+  <footer class="prototype-disclaimer">
+    ATLAS er en formativ evalueringsprototype og skal ikke brukes til kliniske beslutninger.<br>
+    Ingen reelle pasientopplysninger eller opplysninger om helsepersonell inngår.<br>
+    <span style="font-size: 0.7rem;">ATLAS is a formative evaluation prototype and must not be used for clinical decision-making. No real patient or clinician data is included.</span>
+  </footer>
+
+  <script src="../js/nav.js"></script>
+</body>
+</html>
